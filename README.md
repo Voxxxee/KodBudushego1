@@ -27,5 +27,5 @@ py movie_library.py
 
 ### 1. Клонирование репозитория
 ```bash
-git clone https://github.com/Voxxxee/movie-library.git
+git clone https://github.com/Voxxxee/KodBudushego1.git
 cd movie-library
